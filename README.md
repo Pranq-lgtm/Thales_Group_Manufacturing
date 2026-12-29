@@ -135,6 +135,7 @@ Thales_Group_Manufacturing/
 ├── streamlit_manufacturing_dashboard.py   # Main Streamlit application (5 tabs + audit)
 ├── Thales_Group_Manufacturing.csv         # Dataset (100K records, 50 machines)
 ├── requirements.txt                       # Python dependencies (incl. scipy)
+├── screenshots/                           # Updated dashboard screenshots (all 5 tabs)
 └── README.md                              # Project documentation & audit findings
 ```
 
@@ -142,11 +143,22 @@ Thales_Group_Manufacturing/
 
 ## 📸 Screenshots
 
-<img width="1906" height="971" alt="Screenshot 2026-11-13 124341" src="https://github.com/user-attachments/assets/f7a350ef-c197-462f-82e5-719fcf506838" />
+### Tab 1 — Efficiency Prediction & Benchmark
+![Tab 1: Prediction Simulator, Leakage Advisory, Benchmark & Confusion Matrix](screenshots/01_prediction_benchmark.png)
 
-<img width="1912" height="976" alt="Screenshot 2026-11-13 124409" src="https://github.com/user-attachments/assets/c3fa2876-1b0c-44a3-97f9-04d47b2f9349" />
+### Tab 2 — Machine-Level Insights & Statistical Homogeneity
+![Tab 2: Fleet Distribution, Binomial Control Chart & Machine Profiling](screenshots/02_machine_insights.png)
 
-<img width="1907" height="970" alt="Screenshot 2026-11-13 124431" src="https://github.com/user-attachments/assets/6ca1cd85-dd29-4462-8591-abe6fd198f39" />
+### Tab 3 — Explainability Panel (XAI)
+![Tab 3: Model-Native Importance, Permutation Importance & Local Attribution](screenshots/03_explainability_xai.png)
+
+### Tab 4 — Sensor & 6G Diagnostics
+![Tab 4: Operation Modes, Phase Space, Correlation Heatmap & Hypothesis Tests](screenshots/04_sensor_6g_diagnostics.png)
+
+### Tab 5 — Data Audit & Model Validation
+![Tab 5: Rule Reconstruction & Train/CV/Test Protocol](screenshots/05_data_audit_validation.png)
+
+![Tab 5: 3-Regime Leakage Ablation & Generalization Stress Tests](screenshots/06_ablation_validation.png)
 
 ---
 
